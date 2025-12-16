@@ -1,0 +1,25 @@
+# Data (keep raw data out of git)
+data/raw/*
+data/interim/*
+data/features/*
+
+# Allow folder placeholders
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/features/.gitkeep
+
+# Secrets / env
+.env
+*.key
+*.pem
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.vscode/
