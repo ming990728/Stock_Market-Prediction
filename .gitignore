@@ -23,3 +23,24 @@ __pycache__/
 # OS / editor
 .DS_Store
 .vscode/
+
+# Environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Experiment tracking
+mlruns/
+wandb/
+
+# Local outputs
+logs/
+models/*.pkl
+models/*.joblib
+models/*.pt
