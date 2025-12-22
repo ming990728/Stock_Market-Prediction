@@ -44,3 +44,6 @@ logs/
 models/*.pkl
 models/*.joblib
 models/*.pt
+
+# PyCharm
+.idea/
