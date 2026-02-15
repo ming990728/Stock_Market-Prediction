@@ -1,0 +1,24 @@
+{
+  "strategy": {
+    "n_days": 1063,
+    "total_return": 0.4164406603063724,
+    "cagr": 0.0860350250744586,
+    "sharpe": 0.5803174297923017,
+    "max_drawdown": -0.08954481323831964
+  },
+  "buy_hold": {
+    "n_days": 1063,
+    "total_return": 0.5415330508535094,
+    "cagr": 0.10804404323323658,
+    "sharpe": 0.44048112198293293,
+    "max_drawdown": -0.2628579175141601
+  },
+  "avg_weight": 0.3782039145647421,
+  "turnover_sum_abs_dw": 34.37799166721703,
+  "trades_count": 658,
+  "pct_days_in_market": 0.9990592662276576,
+  "best_params": {
+    "lr__C": 0.1
+  },
+  "best_cv_score": 0.5035662710879295
+}
