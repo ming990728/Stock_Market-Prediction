@@ -1,0 +1,39 @@
+tickers: ["SPY", "QQQ", "IWM", "TLT", "GLD"]
+start: "2005-01-01"
+end: "2025-12-31"
+auto_adjust: true
+
+rebalance_every: 1
+
+splits:
+  test_frac: 0.20
+  val_frac: 0.20
+
+sequence:
+  seq_len: 20
+
+model:
+  lstm_units: 32
+  dense_units: 16
+  dropout: 0.2
+  lr: 0.001
+
+train:
+  epochs: 100
+  batch_size: 64
+  patience: 10
+  seed: 42
+
+signal:
+  smooth_span: 5
+  sizing: "sigmoid"
+  delta: 0.005
+  eps: 0.005
+  k: 12.0
+  w_floor: 0.0
+  apply_exec_shift: 1
+
+backtest:
+  tc: 0.0003
+  rf_annual: 0.04
+  include_bh_entry_cost: true

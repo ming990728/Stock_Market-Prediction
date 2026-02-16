@@ -1,7 +1,7 @@
 LICENSE
 README.md
 pyproject.toml
-src/market_pred/_init_.py
+src/market_pred/__init__.py
 src/market_pred/backtest.py
 src/market_pred/data.py
 src/market_pred/features.py
@@ -9,7 +9,7 @@ src/market_pred/metrics.py
 src/market_pred/paths.py
 src/market_pred/plots.py
 src/market_pred/splits.py
-src/market_pred/models/_init_.py
+src/market_pred/models/__init__.py
 src/market_pred/models/lr.py
 src/market_pred/models/lstm.py
 src/market_prediction.egg-info/PKG-INFO

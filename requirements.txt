@@ -8,3 +8,4 @@ pyyaml
 tqdm
 jupyter
 ipykernel
+pyarrow

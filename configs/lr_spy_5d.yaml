@@ -1,0 +1,22 @@
+ticker: "SPY"
+start: "2005-01-01"
+end: null
+auto_adjust: true
+
+hold_days: 5
+test_frac: 0.20
+
+lr:
+  n_splits: 5
+  C: [0.01, 0.1, 1.0, 10.0]
+  max_iter: 5000
+
+signal:
+  delta: 0.02
+  eps: 0.02
+  apply_exec_shift: 1
+
+backtest:
+  tc: 0.0003
+  rf_annual: 0.04
+  include_bh_entry_cost: true
